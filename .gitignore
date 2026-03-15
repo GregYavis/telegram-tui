@@ -1,0 +1,8 @@
+
+env.json
+__pycache__
+.DS_Store
+.idea
+User.session
+.venv
+.env

@@ -1,0 +1,21 @@
+
+Screen {
+        align: center middle;
+    }
+
+Container{
+    width: auto;
+    align: center middle;
+}
+
+#phone{
+    width: 50;
+}
+
+#code{
+    width: 50;
+}
+
+#password{
+    width: 50;
+}
